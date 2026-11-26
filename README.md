@@ -1,4 +1,4 @@
-Datheon Machine Learning & Data Science Internship
+# Datheon Machine Learning & Data Science Internship
 
 This repository contains my completed projects for the Datheon Machine Learning & Data Science Internship.
 
